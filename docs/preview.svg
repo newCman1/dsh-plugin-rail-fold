@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "PingFang SC", sans-serif; }
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace; }
+      .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+      .sub { font-size: 12.5px; fill: #64748B; }
+      .badge { font-size: 11px; font-weight: 600; }
+      .fold-t { font-size: 12.5px; font-weight: 600; fill: #4E5663; }
+      .fold-m { font-size: 12px; fill: #81858C; }
+      .fold-c { font-size: 12px; fill: #61666B; }
+      .think-t { font-size: 12.5px; font-weight: 500; fill: #4A6FA5; }
+      .think-live { font-size: 12.5px; font-weight: 600; fill: #4176E6; }
+      .tool-t { font-size: 12.5px; font-weight: 500; fill: #4E5663; }
+      .body { font-size: 12.5px; fill: #61666B; }
+      .body-main { font-size: 12.5px; font-weight: 600; fill: #0F1115; }
+      .body-text { font-size: 12px; fill: #262930; }
+      .muted-it { font-size: 11.5px; font-style: italic; fill: #81858C; }
+      .ok { font-size: 12px; font-weight: 700; fill: #4CA874; }
+    </style>
+    <filter id="cardSh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <path id="whaleMark" d="M15.3 1c-.2-.1-.3.1-.4.2-.2.3-.5.4-.9.4-.5 0-1 .2-1.4.6-.1-.5-.4-.8-.8-1-.2-.1-.5-.2-.6-.4-.1-.2-.1-.3-.2-.5 0-.1-.1-.2-.2-.2-.1 0-.2.1-.2.2-.2.4-.3.8-.3 1.2 0 .9.4 1.7 1.2 2.2.1.1.1.1.1.2l-.2.5c0 .1-.1.1-.2.1-.4-.2-.8-.4-1.1-.8-.6-.5-1.1-1.1-1.7-1.6-.2-.1-.3-.2-.5-.3-.6-.6.1-1.1.3-1.2.2-.1.1-.3-.5-.3s-1.1.2-1.7.4l-.3.1c-.6-.1-1.2-.1-1.9 0C2.6.9 1.6 1.5.9 2.4c-.9 1.2-1.1 2.5-.8 3.9.3 1.5 1 2.7 2.2 3.6 1.2 1 2.6 1.5 4.1 1.4 1-.1 2-.2 3.2-1.2.3.1.6.2 1.2.3.4 0 .8 0 1.1-.1.5-.1.4-.5.3-.6-1.4-.7-1.1-.4-1.4-.6.7-.8 1.8-2.3 2.1-4.3 0-.2.1-.5.1-.7 0-.1 0-.2.1-.2.3 0 .7-.1 1-.3.9-.5 1.3-1.3 1.4-2.3 0-.1 0-.3-.2-.4Z"/>
+    <path id="codeGlyph" d="M4.2 3.8 1.4 7 4.2 10.2M9.8 3.8 12.6 7 9.8 10.2M8.2 2.6 5.8 11.4" fill="none" stroke="#61666B" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <rect width="1160" height="720" fill="#F6F8FB"/>
+  <text x="32" y="34" class="font h1">dsh-plugin-rail-fold — Minimal Left-Rail &amp; Whole-Turn Folding</text>
+  <text x="32" y="55" class="font sub">Whole-turn Thought for … folding · Interrupted steering fold · Unified Codemode sub-rail · Harmonized light/dark tokens</text>
+
+  <!-- ==================== LEFT: COLLAPSED ==================== -->
+  <rect x="28" y="74" width="540" height="618" rx="14" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#cardSh)"/>
+  <rect x="46" y="90" width="184" height="22" rx="11" fill="#F1F5F9"/>
+  <text x="58" y="105" class="font badge" fill="#334155">Collapsed · Whole-Turn</text>
+  <text x="242" y="105" class="font sub">Superseded &amp; settled rounds auto-fold</text>
+  <line x1="28" y1="124" x2="568" y2="124" stroke="#F1F5F9"/>
+
+  <!-- User prompt 1 -->
+  <rect x="176" y="140" width="368" height="32" rx="10" fill="#EEF3FC"/>
+  <text x="192" y="160" class="font body-text">Refactor the date parser and add edge-case unit tests.</text>
+
+  <!-- Superseded mid-turn interrupted segment -->
+  <circle cx="62" cy="198" r="4" fill="#FFFFFF" stroke="#D98A36" stroke-width="1.5"/>
+  <text x="78" y="202" class="font fold-t">Interrupted · 3 thoughts</text>
+  <text x="246" y="202" class="font fold-m">· 4 tools ·</text>
+  <text x="306" y="202" class="font fold-c">Codemode ×5</text>
+  <path d="M394 199 L398 203 L402 199" fill="none" stroke="#61666B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mid-turn steering prompt -->
+  <rect x="180" y="222" width="364" height="32" rx="10" fill="#EEF3FC"/>
+  <text x="196" y="242" class="font body-text">Keep ISO-8601 strict mode enabled by default as well.</text>
+
+  <!-- Settled Turn Master Toggle -->
+  <rect x="48" y="268" width="496" height="28" rx="7" fill="#F8FAFC"/>
+  <circle cx="62" cy="282" r="4" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.5"/>
+  <text x="78" y="286" class="font fold-t">Thought for 1m 24s</text>
+  <text x="214" y="286" class="font fold-m">· 5 tools ·</text>
+  <text x="274" y="286" class="font fold-c">Codemode ×6</text>
+  <text x="358" y="286" class="font fold-m">·</text>
+  <text x="368" y="286" class="mono" style="font-size:11.5px;font-weight:600;fill:#2F9E66;">+28</text>
+  <text x="398" y="286" class="mono" style="font-size:11.5px;font-weight:600;fill:#D94848;">−9</text>
+  <path d="M428 283 L432 287 L436 283" fill="none" stroke="#61666B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Intermediate Reply on rail -->
+  <line x1="62" y1="306" x2="62" y2="352" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="62" cy="316" r="3" fill="#CBD5E1"/>
+  <text x="84" y="320" class="font body">Updated the tokenizer and added strict ISO-8601 guards;</text>
+  <text x="84" y="339" class="font body">running</text>
+  <rect x="134" y="326" width="68" height="18" rx="4" fill="#F3F5FA" stroke="#E2E8F0"/>
+  <text x="140" y="339" class="mono" style="font-size:10.5px;fill:#334155;">npm test</text>
+  <text x="208" y="339" class="font body">and linting now.</text>
+
+  <!-- Final Whale Reply -->
+  <use href="#whaleMark" x="54" y="382" fill="#4176E6"/>
+  <text x="84" y="393" class="font body-main">Completed parser refactor and verification:</text>
+
+  <text x="84" y="422" class="font body-text">•</text>
+  <text x="98" y="422" class="mono" style="font-size:11px;font-weight:600;fill:#3B6FD8;">src/dateParser.ts</text>
+  <text x="218" y="422" class="font body-text">: extracted timezone helper &amp; strict ISO flag</text>
+
+  <text x="84" y="446" class="font body-text">•</text>
+  <text x="98" y="446" class="mono" style="font-size:11px;font-weight:600;fill:#3B6FD8;">src/validators.ts</text>
+  <text x="218" y="446" class="font body-text">: added leap-second &amp; offset validation</text>
+
+  <text x="84" y="470" class="font body-text">•</text>
+  <text x="98" y="470" class="mono" style="font-size:11px;font-weight:600;fill:#3B6FD8;">tests/dateParser.test.ts</text>
+  <text x="274" y="470" class="font body-text">: covered strict &amp; lenient modes</text>
+
+  <text x="84" y="502" class="font body-main">Checks:</text>
+  <text x="84" y="524" class="font body-text" fill="#2F9E66">✓ npm run lint passed</text>
+  <text x="84" y="544" class="font body-text" fill="#2F9E66">✓ npm test (42 passed, 0 failed)</text>
+
+  <rect x="46" y="610" width="504" height="64" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="62" y="631" class="font badge" fill="#0F172A">Clean Interrupted &amp; Settled Fold</text>
+  <text x="62" y="649" class="font sub">Interrupted segments fold between prompts immediately; settled</text>
+  <text x="62" y="665" class="font sub">thinking &amp; tools collapse behind Thought for … with 1-click expand.</text>
+
+  <!-- ==================== RIGHT: EXPANDED ==================== -->
+  <rect x="592" y="74" width="540" height="618" rx="14" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#cardSh)"/>
+  <rect x="610" y="90" width="242" height="22" rx="11" fill="#EFF6FF"/>
+  <text x="622" y="105" class="font badge" fill="#1D4ED8">Expanded · Nested Rail &amp; Live Wave</text>
+  <text x="862" y="105" class="font sub">Unified Codemode + active pulse</text>
+  <line x1="592" y1="124" x2="1132" y2="124" stroke="#F1F5F9"/>
+
+  <!-- Expanded Turn Header -->
+  <rect x="612" y="140" width="500" height="28" rx="7" fill="#EFF6FF" fill-opacity="0.55"/>
+  <circle cx="626" cy="154" r="4" fill="#FFFFFF" stroke="#5A83C8" stroke-width="1.5"/>
+  <text x="642" y="158" class="font fold-t">Thought for 1m 24s</text>
+  <text x="778" y="158" class="font fold-m">· 5 tools ·</text>
+  <text x="838" y="158" class="font fold-c">Codemode ×6</text>
+  <path d="M926 159 L930 155 L934 159" fill="none" stroke="#5A83C8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Main Process Rail -->
+  <line x1="626" y1="168" x2="626" y2="444" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Thinking (settled) -->
+  <circle cx="626" cy="190" r="3.5" fill="#FFFFFF" stroke="#7898CC" stroke-width="1.5"/>
+  <text x="646" y="194" class="font think-t">Thinking</text>
+  <text x="708" y="194" class="font muted-it">· Enforce strict ISO-8601 parsing before updating tests...</text>
+
+  <!-- Tool 1: Codemode (0 subcalls) -->
+  <circle cx="626" cy="220" r="3.5" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.5"/>
+  <use href="#codeGlyph" x="644" y="213"/>
+  <text x="664" y="224" class="font tool-t">Codemode</text>
+  <text x="738" y="224" class="font fold-m">· Add strict ISO check and edge-case tests</text>
+  <text x="1032" y="224" class="font ok">✓</text>
+
+  <!-- Thinking (settled) -->
+  <circle cx="626" cy="250" r="3.5" fill="#FFFFFF" stroke="#7898CC" stroke-width="1.5"/>
+  <text x="646" y="254" class="font think-t">Thinking</text>
+  <text x="708" y="254" class="font muted-it">· Run lint, typecheck, and full unit test suite...</text>
+
+  <!-- Tool 2: Codemode x3 calls (Expanded Borderless Sub-Rail, Script hidden) -->
+  <circle cx="626" cy="280" r="3.5" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.5"/>
+  <path d="M645 283 L649 279 L653 283" fill="none" stroke="#61666B" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="664" y="284" class="font tool-t">Codemode</text>
+  <text x="738" y="284" class="font fold-m">· Verify lint, types, and test suite</text>
+  <text x="954" y="284" class="font fold-m" style="font-size:11.5px;">×3 calls</text>
+  <text x="1008" y="284" class="font ok">✓</text>
+
+  <!-- Inner borderless sub-rail (no redundant Script row) -->
+  <line x1="654" y1="302" x2="654" y2="372" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="654" cy="308" r="2.8" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.3"/>
+  <text x="670" y="312" class="font tool-t" style="font-size:11.5px;">Bash</text>
+  <text x="708" y="312" class="font fold-m" style="font-size:11.5px;">· npm run lint</text>
+  <text x="798" y="312" class="font ok" style="font-size:11px;">✓</text>
+
+  <circle cx="654" cy="336" r="2.8" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.3"/>
+  <text x="670" y="340" class="font tool-t" style="font-size:11.5px;">Bash</text>
+  <text x="708" y="340" class="font fold-m" style="font-size:11.5px;">· npm run typecheck</text>
+  <text x="832" y="340" class="font ok" style="font-size:11px;">✓</text>
+
+  <circle cx="654" cy="364" r="2.8" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.3"/>
+  <text x="670" y="368" class="font tool-t" style="font-size:11.5px;">Bash</text>
+  <text x="708" y="368" class="font fold-m" style="font-size:11.5px;">· npm test</text>
+  <text x="778" y="368" class="font ok" style="font-size:11px;">✓</text>
+
+  <!-- Tool 3: Codemode -->
+  <circle cx="626" cy="404" r="3.5" fill="#FFFFFF" stroke="#84B89B" stroke-width="1.5"/>
+  <use href="#codeGlyph" x="644" y="397"/>
+  <text x="664" y="408" class="font tool-t">Codemode</text>
+  <text x="738" y="408" class="font fold-m">· Confirm git status and diff</text>
+  <text x="914" y="408" class="font ok">✓</text>
+
+  <!-- Live Rhythmic Thinking Example Card -->
+  <rect x="610" y="476" width="504" height="122" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="626" y="498" class="font badge" fill="#1D4ED8">Live State · Rhythmic Thinking</text>
+  <circle cx="634" cy="524" r="8" fill="#4176E6" fill-opacity="0.18"/>
+  <circle cx="634" cy="524" r="3.5" fill="#4176E6"/>
+  <text x="648" y="528" class="font think-live">Thinking</text>
+  <rect x="714" y="520" width="2" height="8" rx="1" fill="#4176E6"/>
+  <rect x="718" y="517" width="2" height="12" rx="1" fill="#4176E6"/>
+  <rect x="722" y="521" width="2" height="6" rx="1" fill="#4176E6"/>
+
+  <line x1="654" y1="538" x2="654" y2="584" stroke="#4176E6" stroke-width="2" stroke-opacity="0.5"/>
+  <text x="664" y="550" class="font muted-it" fill-opacity="0.72">Checking timezone offset parsing for UTC±hh:mm inputs...</text>
+  <text x="664" y="566" class="font muted-it" fill-opacity="0.86">Verifying leap-second normalization across boundary tests...</text>
+  <text x="664" y="582" class="font muted-it">All 42 unit tests passed; preparing concise summary.</text>
+
+  <rect x="610" y="610" width="504" height="64" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="626" y="631" class="font badge" fill="#0F172A">Clean Sub-Rail &amp; Harmonized Palette</text>
+  <text x="626" y="649" class="font sub">Unified &lt;/&gt; Codemode glyph, inline ×N calls badge before ✓,</text>
+  <text x="626" y="665" class="font sub">hidden redundant Script row when sub-calls exist.</text>
+</svg>
